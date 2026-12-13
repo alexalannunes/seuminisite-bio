@@ -316,6 +316,18 @@ a {
   transform: rotate(6deg);
 }
 
+.hero-celular {
+  position: absolute;
+  z-index: 7;
+  width: 178px;
+  left: -34px;
+  bottom: -26px;
+  border: 3px solid var(--roxo-escuro);
+  border-radius: 26px;
+  box-shadow: 5px 6px 0 var(--roxo-escuro);
+  transform: rotate(-7deg);
+}
+
 /* ---------- letreiro ---------- */
 .letreiro {
   background: var(--roxo);
@@ -859,5 +871,11 @@ a {
 
   .dica {
     display: none;
+  }
+
+  .hero-celular {
+    width: 126px;
+    left: -10px;
+    bottom: -18px;
   }
 }

@@ -71,6 +71,11 @@ export default function Home() {
             ))}
             <span className="adesivo adesivo-1">pronto em minutos!</span>
             <span className="adesivo adesivo-2">sem programar</span>
+            <img
+              className="hero-celular"
+              src="/celular.webp"
+              alt=""
+            />
           </div>
         </div>
       </section>
