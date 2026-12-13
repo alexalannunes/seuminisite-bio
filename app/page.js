@@ -134,30 +134,32 @@ export default function Home() {
             Quanto custa? <span className="rabisco">Dez conto.</span>
           </h2>
           <p className="sub-secao">
-            Qualquer modelo da lojinha sai pelo mesmo preço, sem pegadinha e
-            sem mensalidade escondida.
+            Os R$ 10 são só do template editável no Canva. Você personaliza
+            com suas fotos, seus textos e seus links, e publica. Sem
+            mensalidade escondida.
           </p>
           <div className="preco-card">
             <span className="preco-etiqueta">preço de lançamento</span>
             <div className="preco-valor">
               <span className="preco-cifrao">R$</span>10
-              <span className="preco-unidade">por modelo</span>
+              <span className="preco-unidade">por template</span>
             </div>
             <ul className="preco-lista">
-              <li>Modelo completo da sua profissão</li>
-              <li>Editável no Canva gratuito, do seu jeito</li>
-              <li>Pronto para publicar e colar na bio</li>
+              <li>Template completo da sua profissão</li>
+              <li>Você edita no Canva gratuito, do seu jeito</li>
+              <li>Você publica e cola o endereço na bio</li>
+              <li>Não inclui a montagem feita por mim</li>
               <li>Atendimento direto no WhatsApp</li>
             </ul>
             <a
               className="btn btn-grande btn-comprar"
               href={linkWhats(
-                "Oi! Vi a lojinha do Seu MiniSite e quero um modelo por R$ 10. Pode me passar os detalhes?"
+                "Oi! Vi a lojinha do Seu MiniSite e quero o template por R$ 10. Pode me passar os detalhes?"
               )}
               target="_blank"
               rel="noopener noreferrer"
             >
-              Quero o meu por R$ 10
+              Quero o template por R$ 10
             </a>
           </div>
         </div>
@@ -169,7 +171,9 @@ export default function Home() {
           <p>
             Se você não sabe mexer no Canva ou está sem tempo, deixa comigo:
             eu monto tudo para você, com suas fotos, seus serviços e seus
-            links, prontinho para colar na bio.
+            links, prontinho para colar na bio. Esse serviço de montagem é
+            separado do template de R$ 10 e o valor a gente combina no
+            WhatsApp.
           </p>
           <a
             className="btn btn-grande btn-comprar"

@@ -61,7 +61,7 @@ export default async function ModeloPage({ params, searchParams }) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Quero esse por R$ 10
+              Quero o template por R$ 10
             </a>
           </>
         )}
