@@ -44,11 +44,10 @@ export default function Loja() {
               style={{ "--cor": m.cor, "--giro": `${(i % 3) - 1}deg` }}
             >
               <span className="selo">{m.categoria}</span>
+              <span className="preco-selo">R$ 10</span>
               <a
                 className="celular"
                 href={m.preview}
-                target="_blank"
-                rel="noopener noreferrer"
                 aria-label={`Ver o modelo de ${m.nome} funcionando`}
               >
                 <span className="notch" />
@@ -62,12 +61,7 @@ export default function Loja() {
               <h3>{m.nome}</h3>
               <p>{m.desc}</p>
               <div className="acoes">
-                <a
-                  className="btn btn-ver"
-                  href={m.preview}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
+                <a className="btn btn-ver" href={m.preview}>
                   Ver modelo
                 </a>
                 <a

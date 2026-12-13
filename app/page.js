@@ -18,6 +18,7 @@ export default function Home() {
           <nav className="menu">
             <a href="#modelos">Modelos</a>
             <a href="#como-funciona">Como funciona</a>
+            <a href="#preco">Preço</a>
             <a
               className="btn btn-comprar btn-topo"
               href={whatsGeral}
@@ -118,6 +119,41 @@ export default function Home() {
                 links, publica e cola o endereço na bio do Instagram.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="preco" id="preco">
+        <div className="wrap">
+          <h2 className="titulo-secao">
+            Quanto custa? <span className="rabisco">Dez conto.</span>
+          </h2>
+          <p className="sub-secao">
+            Qualquer modelo da lojinha sai pelo mesmo preço, sem pegadinha e
+            sem mensalidade escondida.
+          </p>
+          <div className="preco-card">
+            <span className="preco-etiqueta">preço de lançamento</span>
+            <div className="preco-valor">
+              <span className="preco-cifrao">R$</span>10
+              <span className="preco-unidade">por modelo</span>
+            </div>
+            <ul className="preco-lista">
+              <li>Modelo completo da sua profissão</li>
+              <li>Editável no Canva gratuito, do seu jeito</li>
+              <li>Pronto para publicar e colar na bio</li>
+              <li>Atendimento direto no WhatsApp</li>
+            </ul>
+            <a
+              className="btn btn-grande btn-comprar"
+              href={linkWhats(
+                "Oi! Vi a lojinha do Seu MiniSite e quero um modelo por R$ 10. Pode me passar os detalhes?"
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Quero o meu por R$ 10
+            </a>
           </div>
         </div>
       </section>

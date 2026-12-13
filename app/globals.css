@@ -112,7 +112,7 @@ a {
 }
 
 .logo {
-  font-size: 1.45rem;
+  font-size: 1.18rem;
   font-weight: 700;
   color: var(--roxo-escuro);
   text-decoration: none;
@@ -122,17 +122,17 @@ a {
 .logo-icone {
   display: inline-grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
+  width: 28px;
+  height: 28px;
   background: var(--roxo);
   color: #fff;
   border: 2.5px solid var(--roxo-escuro);
-  border-radius: 11px;
+  border-radius: 9px;
   box-shadow: 2.5px 2.5px 0 var(--roxo-escuro);
   transform: rotate(-6deg);
-  font-size: 1rem;
-  vertical-align: -8px;
-  margin-right: 6px;
+  font-size: 0.85rem;
+  vertical-align: -7px;
+  margin-right: 5px;
 }
 
 .menu {
@@ -154,6 +154,8 @@ a {
 
 .btn-topo {
   padding: 9px 18px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* ---------- hero ---------- */
@@ -643,6 +645,156 @@ a {
 
 .whats-flutuante:hover {
   transform: scale(1.08) rotate(-5deg);
+}
+
+/* ---------- selo de preço no card ---------- */
+.preco-selo {
+  position: absolute;
+  top: -14px;
+  left: 16px;
+  z-index: 6;
+  background: var(--amarelo);
+  color: var(--roxo-escuro);
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: 2.5px solid var(--roxo-escuro);
+  border-radius: 999px;
+  padding: 3px 14px;
+  transform: rotate(-4deg);
+  box-shadow: 2.5px 2.5px 0 var(--roxo-escuro);
+}
+
+/* ---------- seção de preço ---------- */
+.preco {
+  padding: 70px 0 10px;
+}
+
+.preco-card {
+  position: relative;
+  max-width: 460px;
+  margin: 26px auto 0;
+  background: #fff;
+  border: 3px solid var(--roxo-escuro);
+  border-radius: 30px;
+  box-shadow: 8px 9px 0 var(--lilas);
+  padding: 44px 36px 38px;
+  text-align: center;
+  transform: rotate(-0.8deg);
+}
+
+.preco-etiqueta {
+  position: absolute;
+  top: -17px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  background: var(--rosa);
+  color: #fff;
+  font-family: var(--font-display), sans-serif;
+  font-weight: 600;
+  border: 2.5px solid var(--roxo-escuro);
+  border-radius: 999px;
+  padding: 5px 18px;
+  box-shadow: 3px 3px 0 var(--roxo-escuro);
+  white-space: nowrap;
+}
+
+.preco-valor {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 5.2rem;
+  line-height: 1;
+  color: var(--roxo);
+  margin-bottom: 8px;
+}
+
+.preco-cifrao {
+  font-size: 2rem;
+  vertical-align: 1.6rem;
+  margin-right: 4px;
+}
+
+.preco-unidade {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #6b5b95;
+  margin-top: 4px;
+}
+
+.preco-lista {
+  list-style: none;
+  text-align: left;
+  margin: 24px auto 30px;
+  max-width: 320px;
+  display: grid;
+  gap: 11px;
+  font-weight: 700;
+  color: #55457d;
+}
+
+.preco-lista li {
+  padding-left: 32px;
+  position: relative;
+}
+
+.preco-lista li::before {
+  content: "✦";
+  position: absolute;
+  left: 2px;
+  color: var(--rosa);
+  font-size: 1.05rem;
+}
+
+/* ---------- página do modelo (preview) ---------- */
+.preview {
+  min-height: 100dvh;
+  background: var(--lavanda);
+}
+
+.preview-coluna {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 60px rgba(59, 29, 110, 0.25);
+}
+
+.preview-foto {
+  width: 100%;
+  display: block;
+}
+
+.preview-barra {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 2.5px solid var(--roxo-escuro);
+  border-radius: 999px;
+  box-shadow: 4px 5px 0 var(--roxo-escuro);
+  padding: 8px 10px 8px 20px;
+  max-width: 94vw;
+}
+
+.preview-voltar {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--roxo-escuro);
+  white-space: nowrap;
+}
+
+.preview-voltar:hover {
+  color: var(--roxo);
+}
+
+.preview-comprar {
+  white-space: nowrap;
 }
 
 /* ---------- responsivo ---------- */
