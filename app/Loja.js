@@ -44,7 +44,6 @@ export default function Loja() {
               style={{ "--cor": m.cor, "--giro": `${(i % 3) - 1}deg` }}
             >
               <span className="selo">{m.categoria}</span>
-              <span className="preco-selo">R$ 10</span>
               <a
                 className="celular"
                 href={m.preview}

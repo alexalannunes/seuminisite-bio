@@ -160,20 +160,21 @@ export default function Home() {
 
       <section className="chamada">
         <div className="wrap chamada-inner">
-          <h2>Não achou a sua profissão?</h2>
+          <h2>Quer seu minisite pronto ainda hoje?</h2>
           <p>
-            Me chama que eu monto um modelo do seu jeitinho, com as suas cores
-            e os seus serviços.
+            Se você não sabe mexer no Canva ou está sem tempo, deixa comigo:
+            eu monto tudo para você, com suas fotos, seus serviços e seus
+            links, prontinho para colar na bio.
           </p>
           <a
             className="btn btn-grande btn-comprar"
             href={linkWhats(
-              "Oi! Vi a lojinha do Seu MiniSite, mas não achei modelo para a minha profissão. Você monta um pra mim?"
+              "Oi! Vi a lojinha do Seu MiniSite e quero meu minisite pronto ainda hoje. Você monta para mim?"
             )}
             target="_blank"
             rel="noopener noreferrer"
           >
-            Quero um modelo só meu
+            Falar comigo no WhatsApp
           </a>
         </div>
       </section>
