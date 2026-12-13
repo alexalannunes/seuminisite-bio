@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { modelos } from "../../lib/modelos";
+import { modelos, linkWhats } from "../../lib/modelos";
 
 export function generateStaticParams() {
   return modelos.map((m) => ({ slug: m.slug }));
@@ -15,10 +15,15 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default async function ModeloPage({ params }) {
+export default async function ModeloPage({ params, searchParams }) {
   const { slug } = await params;
   const modelo = modelos.find((m) => m.slug === slug);
   if (!modelo) notFound();
+
+  // Link de prospecção (?demo=1): mostra só a página, sem preço.
+  // Quem chega pela home vê a barra de compra com o preço normalmente.
+  const { demo } = (await searchParams) || {};
+  const ehDemo = demo !== undefined;
 
   return (
     <main className="preview">
@@ -31,17 +36,35 @@ export default async function ModeloPage({ params }) {
       </div>
 
       <div className="preview-barra">
-        <a className="preview-voltar" href="/#modelos">
-          ← Todos os modelos
-        </a>
-        <a
-          className="btn btn-comprar preview-comprar"
-          href={modelo.comprar}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Quero esse por R$ 10
-        </a>
+        {ehDemo ? (
+          <>
+            <span className="preview-voltar">Demonstração</span>
+            <a
+              className="btn btn-comprar preview-comprar"
+              href={linkWhats(
+                `Oi! Vi a demonstração do modelo de ${modelo.nome} e quero um assim pro meu perfil.`
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Quero um assim
+            </a>
+          </>
+        ) : (
+          <>
+            <a className="preview-voltar" href="/#modelos">
+              ← Todos os modelos
+            </a>
+            <a
+              className="btn btn-comprar preview-comprar"
+              href={modelo.comprar}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Quero esse por R$ 10
+            </a>
+          </>
+        )}
       </div>
     </main>
   );
