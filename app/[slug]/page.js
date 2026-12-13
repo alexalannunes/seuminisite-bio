@@ -47,7 +47,7 @@ export default async function ModeloPage({ params, searchParams }) {
       titulo: "Site completo",
       preco: "R$ 149",
       texto:
-        "Um site completo e profissional para o seu negócio, feito sob medida para você.",
+        "Minisite completo, com páginas de serviços, fotos, preços e localização do seu negócio.",
       botao: "Quero o site completo",
       mensagem: `Oi! Vi o modelo de ${modelo.nome} e quero o site completo por R$ 149.`,
       destaque: false,
