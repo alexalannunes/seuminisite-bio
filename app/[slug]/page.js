@@ -20,10 +20,39 @@ export default async function ModeloPage({ params, searchParams }) {
   const modelo = modelos.find((m) => m.slug === slug);
   if (!modelo) notFound();
 
-  // Link de prospecção (?demo=1): mostra só a página, sem preço.
-  // Quem chega pela home vê a barra de compra com o preço normalmente.
+  // Link de prospecção (?demo=1): mostra só a página, sem preços.
   const { demo } = (await searchParams) || {};
   const ehDemo = demo !== undefined;
+
+  const opcoes = [
+    {
+      titulo: "Só o template",
+      preco: "R$ 10",
+      texto:
+        "Você recebe o template editável no Canva, troca fotos, textos e links do seu jeito e publica.",
+      botao: "Quero o template",
+      mensagem: `Oi! Vi o modelo de ${modelo.nome} e quero só o template por R$ 10.`,
+      destaque: false,
+    },
+    {
+      titulo: "Eu faço por você",
+      preco: "R$ 50",
+      texto:
+        "Eu monto seu minisite com suas fotos, seus serviços e seu WhatsApp, prontinho para colar na bio.",
+      botao: "Quero pronto",
+      mensagem: `Oi! Vi o modelo de ${modelo.nome} e quero que você faça por mim por R$ 50.`,
+      destaque: true,
+    },
+    {
+      titulo: "Site completo",
+      preco: "R$ 149",
+      texto:
+        "Um site completo e profissional para o seu negócio, feito sob medida para você.",
+      botao: "Quero o site completo",
+      mensagem: `Oi! Vi o modelo de ${modelo.nome} e quero o site completo por R$ 149.`,
+      destaque: false,
+    },
+  ];
 
   return (
     <main className="preview">
@@ -35,12 +64,16 @@ export default async function ModeloPage({ params, searchParams }) {
         />
       </div>
 
-      <div className="preview-barra">
+      <section className="preview-opcoes">
         {ehDemo ? (
           <>
-            <span className="preview-voltar">Demonstração</span>
+            <h2>Gostou? Posso fazer um assim para o seu perfil</h2>
+            <p>
+              Com seu nome, suas fotos, seus serviços e botão direto para o
+              seu WhatsApp.
+            </p>
             <a
-              className="btn btn-comprar preview-comprar"
+              className="btn btn-grande btn-comprar"
               href={linkWhats(
                 `Oi! Vi a demonstração do modelo de ${modelo.nome} e quero um assim pro meu perfil.`
               )}
@@ -52,20 +85,38 @@ export default async function ModeloPage({ params, searchParams }) {
           </>
         ) : (
           <>
+            <h2>Como você quer o seu?</h2>
+            <div className="opcoes-grid">
+              {opcoes.map((opcao) => (
+                <article
+                  key={opcao.titulo}
+                  className={
+                    "opcao-card" + (opcao.destaque ? " opcao-destaque" : "")
+                  }
+                >
+                  {opcao.destaque && (
+                    <span className="opcao-etiqueta">mais pedido</span>
+                  )}
+                  <h3>{opcao.titulo}</h3>
+                  <div className="opcao-preco">{opcao.preco}</div>
+                  <p>{opcao.texto}</p>
+                  <a
+                    className="btn btn-comprar"
+                    href={linkWhats(opcao.mensagem)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {opcao.botao}
+                  </a>
+                </article>
+              ))}
+            </div>
             <a className="preview-voltar" href="/#modelos">
-              ← Todos os modelos
-            </a>
-            <a
-              className="btn btn-comprar preview-comprar"
-              href={modelo.comprar}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Quero o template por R$ 10
+              ← Ver todos os modelos
             </a>
           </>
         )}
-      </div>
+      </section>
     </main>
   );
 }
