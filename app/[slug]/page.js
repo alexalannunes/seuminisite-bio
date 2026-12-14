@@ -44,12 +44,12 @@ export default async function ModeloPage({ params, searchParams }) {
       destaque: true,
     },
     {
-      titulo: "Site completo",
+      titulo: "Site completo + Google",
       preco: "R$ 149",
       texto:
-        "Minisite completo, com páginas de serviços, fotos, preços e localização do seu negócio.",
-      botao: "Quero o site completo",
-      mensagem: `Oi! Vi o modelo de ${modelo.nome} e quero o site completo por R$ 149.`,
+        "Minisite completo, com páginas de serviços, fotos, preços e localização, mais seu perfil no Google configurado para aparecer nas buscas e no mapa.",
+      botao: "Quero completo + Google",
+      mensagem: `Oi! Vi o modelo de ${modelo.nome} e quero o site completo + Google por R$ 149.`,
       destaque: false,
     },
   ];
